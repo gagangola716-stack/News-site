@@ -1,0 +1,129 @@
+
+
+
+/* Global Styles */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(51, 50, 50) !important;
+}
+
+/* Navbar */
+
+.form-control {
+    border-radius: 10px 0px 0px 10px !important;
+    border: none;
+    background-color: #323030;
+}
+
+.form-control::placeholder {
+    color: rgb(135, 129, 129);
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border: none;
+    background-color: #323030;
+}
+
+.navbar-logo {
+    width: 40px;
+    height: 40px;
+}
+
+.btn {
+    border-radius: 0px 10px 10px 0px !important;
+    border: none;
+    background-color: #0000ff;
+}
+
+.btn:hover {
+    background-color: #1b1b1b;
+    color: white;
+}
+
+.nav-Link {
+    color: rgb(135, 129, 129);
+    text-decoration: none;
+    margin: 0px 10px;
+}
+
+.nav-Link:hover {
+    color: white;
+}
+
+.nav-Link:active {
+    color: white;
+}
+
+/* Heading */
+
+.heading {
+    color: white;
+}
+
+/* Cards */
+
+
+.card {
+    background-color: #323030;
+}
+
+.card-description {
+    font-size: 13px;
+    color: #a3a0a0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-title {
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.card-title:hover {
+    text-decoration: underline;
+}
+
+.Author,
+.publishedAt {
+    font-size: 12px;
+    color: gray;
+    margin: 0px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.readMore {
+    border-radius: 10px !important;
+    margin-top: 1rem;
+}
+
+.arrow-icon {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    color: white;
+}
+
+/* Image */
+
+.card-img-top {
+    height: 167px;
+}
